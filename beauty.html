@@ -1,0 +1,261 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Stylekart | Beauty</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <style>
+    body {
+      background-color: #fff0f5;
+      font-family: 'Segoe UI', sans-serif;
+    }
+    .navbar {
+      background-color: #ff66b2;
+    }
+    .navbar-brand {
+      font-weight: bold;
+      color: white !important;
+    }
+    .card {
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    }
+    .card-img-top {
+      height: 180px;
+      object-fit: cover;
+      border-radius: 4px 4px 0 0;
+    }
+    .card-body {
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card-title {
+      font-size: 1.1rem;
+      margin-bottom: 10px;
+      color: #333;
+    }
+    .card-text {
+      font-size: 1rem;
+      color: #555;
+      margin-bottom: 15px;
+    }
+    .btn-cart {
+      background-color: #ff66b2;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      transition: background-color 0.3s ease;
+    }
+    .btn-cart:hover {
+      background-color: #e0559e;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Stylekart</a>
+    </div>
+  </nav>
+
+  <div class="container mt-5">
+    <h2 class="text-center mb-4">Beauty & Makeup Products</h2>
+    <div class="row g-4">
+      <!-- Product 1 -->
+      <div class="col-md-3 d-flex">
+        <div class="card" data-name="Matte Lipstick" data-price="499">
+          <img src="https://www.reneecosmetics.in/cdn/shop/files/8906121645491_1_c8d144f0-e818-4c32-80bf-75f13f1ba956.jpg?v=1742483477" class="card-img-top" alt="Lipstick" />
+          <div class="card-body">
+            <h5 class="card-title">Matte Lipstick</h5>
+            <p class="card-text">₹499</p>
+            <button class="btn btn-cart w-100">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="col-md-3 d-flex">
+        <div class="card" data-name="Liquid Foundation" data-price="699">
+          <img src="https://m.media-amazon.com/images/I/51vetQUVfaL._UF1000,1000_QL80_.jpg" class="card-img-top" alt="Foundation" />
+          <div class="card-body">
+            <h5 class="card-title">Liquid Foundation</h5>
+            <p class="card-text">₹699</p>
+            <button class="btn btn-cart w-100">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="col-md-3 d-flex">
+        <div class="card" data-name="Glowing Face Cream" data-price="299">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTozbmkBrUxxZ-HtCVApernQdBLRfZyRgwmrw&s" class="card-img-top" alt="Face Cream" />
+          <div class="card-body">
+            <h5 class="card-title">Glowing Face Cream</h5>
+            <p class="card-text">₹299</p>
+            <button class="btn btn-cart w-100">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="col-md-3 d-flex">
+        <div class="card" data-name="Rose Perfume" data-price="899">
+          <img src="https://www.jcperfumes.com/cdn/shop/files/rose-secrt4.jpg?v=1728287115" class="card-img-top" alt="Perfume" />
+          <div class="card-body">
+            <h5 class="card-title">Rose Perfume</h5>
+            <p class="card-text">₹899</p>
+            <button class="btn btn-cart w-100">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 5 -->
+      <div class="col-md-3 d-flex">
+        <div class="card" data-name="Compact Powder" data-price="349">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzsAdicUoOmA1oNc18Huj4bBMjrJ9lK2CAqw&s" class="card-img-top" alt="Compact Powder" />
+          <div class="card-body">
+            <h5 class="card-title">Compact Powder</h5>
+            <p class="card-text">₹349</p>
+            <button class="btn btn-cart w-100">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 6 -->
+      <div class="col-md-3 d-flex">
+        <div class="card" data-name="Peach Blush" data-price="399">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHm3fuEAaOVVqBirI0XE3f7IpHvqIKIcR7qg&s" class="card-img-top" alt="Blush" />
+          <div class="card-body">
+            <h5 class="card-title">Peach Blush</h5>
+            <p class="card-text">₹399</p>
+            <button class="btn btn-cart w-100">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 7 -->
+      <div class="col-md-3 d-flex">
+        <div class="card" data-name="Volume Mascara" data-price="299">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIVm-LdYRZjKoGRvDqGA_M_IiAUG5hQbA5ow&s" class="card-img-top" alt="Mascara" />
+          <div class="card-body">
+            <h5 class="card-title">Volume Mascara</h5>
+            <p class="card-text">₹299</p>
+            <button class="btn btn-cart w-100">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 8 -->
+      <div class="col-md-3 d-flex">
+        <div class="card" data-name="Makeup Brush Set" data-price="599">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtTKd02Xorb81AE7hM4gASOi_RJGfB6JwhaQ&s" class="card-img-top" alt="Makeup Brush Set" />
+          <div class="card-body">
+            <h5 class="card-title">Makeup Brush Set</h5>
+            <p class="card-text">₹599</p>
+            <button class="btn btn-cart w-100">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal -->
+  <div class="modal fade" id="cartModal" tabindex="-1" aria-labelledby="cartModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="cartModalLabel">Confirm Your Order</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <p><strong>Product:</strong> <span id="modalProductName"></span></p>
+          <p><strong>Price per Unit:</strong> ₹<span id="modalProductPrice"></span></p>
+          <label for="quantityInput"><strong>Quantity:</strong></label>
+          <input type="number" id="quantityInput" min="1" value="1" class="form-control" />
+          <p class="mt-2"><strong>Total Price:</strong> ₹<span id="modalTotalPrice"></span></p>
+          <p><strong>Estimated Delivery Date:</strong> <span id="modalDeliveryDate"></span></p>
+          <hr />
+          <div id="orderConfirmedMessage" class="text-success fw-bold mt-3" style="display:none;">
+            Order confirmed! Thank you for your purchase.
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" id="confirmOrderBtn" class="btn btn-success">Confirm Order</button>
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    const cartModal = new bootstrap.Modal(document.getElementById('cartModal'));
+    const modalProductName = document.getElementById('modalProductName');
+    const modalProductPrice = document.getElementById('modalProductPrice');
+    const modalDeliveryDate = document.getElementById('modalDeliveryDate');
+    const quantityInput = document.getElementById('quantityInput');
+    const modalTotalPrice = document.getElementById('modalTotalPrice');
+    const confirmOrderBtn = document.getElementById('confirmOrderBtn');
+    const orderConfirmedMessage = document.getElementById('orderConfirmedMessage');
+
+    let unitPrice = 0;
+
+    function getDeliveryDate() {
+      const date = new Date();
+      date.setDate(date.getDate() + 5);
+      return date.toLocaleDateString();
+    }
+
+    function updateTotalPrice() {
+      const qty = parseInt(quantityInput.value) || 1;
+      modalTotalPrice.textContent = (unitPrice * qty).toLocaleString();
+    }
+
+    document.querySelectorAll('.btn-cart').forEach(button => {
+      button.addEventListener('click', () => {
+        const card = button.closest('.card');
+        const productName = card.getAttribute('data-name');
+        unitPrice = Number(card.getAttribute('data-price'));
+
+        modalProductName.textContent = productName;
+        modalProductPrice.textContent = unitPrice.toLocaleString();
+        quantityInput.value = 1;
+        updateTotalPrice();
+        modalDeliveryDate.textContent = getDeliveryDate();
+
+        orderConfirmedMessage.style.display = 'none';
+        confirmOrderBtn.style.display = 'inline-block';
+
+        cartModal.show();
+      });
+    });
+
+    quantityInput.addEventListener('input', () => {
+      if (quantityInput.value < 1) quantityInput.value = 1;
+      updateTotalPrice();
+    });
+
+    confirmOrderBtn.addEventListener('click', () => {
+      confirmOrderBtn.style.display = 'none';
+      orderConfirmedMessage.style.display = 'block';
+
+      setTimeout(() => {
+        cartModal.hide();
+        confirmOrderBtn.style.display = 'inline-block';
+        orderConfirmedMessage.style.display = 'none';
+      }, 2000);
+    });
+  </script>
+</body>
+</html>

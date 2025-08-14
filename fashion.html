@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Stylekart | Fashion</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <style>
+    body {
+      background-color: #fffaf5;
+    }
+    .navbar {
+      background-color: #e91e63;
+    }
+    .navbar-brand {
+      font-weight: bold;
+      color: white !important;
+    }
+    .col-md-3 {
+      padding: 10px;
+      display: flex; /* Make columns flex containers to let cards fill height */
+    }
+    .card {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      width: 100%;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    .card img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+      border-top-left-radius: 10px;
+      border-top-right-radius: 10px;
+    }
+    .card-body {
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 15px;
+    }
+    .card-title {
+      font-size: 1.1rem;
+      margin-bottom: 10px;
+    }
+    .card-text {
+      margin: 10px 0;
+      font-weight: bold;
+      color: #444;
+      flex-shrink: 0;
+    }
+    .btn-cart {
+      margin-top: auto;
+      background-color: #e91e63;
+      color: white;
+      border: none;
+      padding: 10px;
+      border-radius: 5px;
+      width: 100%;
+      cursor: pointer;
+      transition: background-color 0.3s;
+      flex-shrink: 0;
+    }
+    .btn-cart:hover {
+      background-color: #ad1457;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Stylekart</a>
+    </div>
+  </nav>
+
+  <div class="container mt-5">
+    <h2 class="text-center mb-4">Fashion - Dresses & Ethnic Wear</h2>
+    <div class="row g-4">
+
+      <!-- Product 1 -->
+      <div class="col-md-3">
+        <div class="card" data-name="Floral Summer Dress" data-price="1299">
+          <img src="https://www.houseofsal.com/cdn/shop/files/15-06-2025jordana26794.jpg?v=1751026399&width=600" class="card-img-top" alt="Floral Dress" />
+          <div class="card-body">
+            <h5 class="card-title">Floral Summer Dress</h5>
+            <p class="card-text">₹1,299</p>
+            <button class="btn btn-cart w-100">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="col-md-3">
+        <div class="card" data-name="Ethnic Kurti Set" data-price="1899">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPxelu0W2QVKC-rccRB6-W_MuqlN_AwQRNSQ&s" class="card-img-top" alt="Kurti Set" />
+          <div class="card-body">
+            <h5 class="card-title">Ethnic Kurti Set</h5>
+            <p class="card-text">₹1,899</p>
+            <button class="btn btn-cart w-100">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="col-md-3">
+        <div class="card" data-name="Party Wear Gown" data-price="2499">
+          <img src="https://img.clevup.in/84601/1648550056779_SKU-0843_0.jpg" class="card-img-top" alt="Gown" />
+          <div class="card-body">
+            <h5 class="card-title">Party Wear Gown</h5>
+            <p class="card-text">₹2,499</p>
+            <button class="btn btn-cart w-100">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="col-md-3">
+        <div class="card" data-name="Designer Lehenga" data-price="3999">
+          <img src="https://5.imimg.com/data5/ECOM/Default/2025/1/478816410/GZ/JX/SH/78595032/new-trending-design-bridal-lehenga-choli-500x500.jpg" class="card-img-top" alt="Lehenga" />
+          <div class="card-body">
+            <h5 class="card-title">Designer Lehenga</h5>
+            <p class="card-text">₹3,999</p>
+            <button class="btn btn-cart w-100">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 5 -->
+      <div class="col-md-3">
+        <div class="card" data-name="Casual Printed Dress" data-price="799">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqY9WNyJyyWAuOL73oe19RHB5FZXlnF784uA&s" class="card-img-top" alt="Casual Dress" />
+          <div class="card-body">
+            <h5 class="card-title">Casual Printed Dress</h5>
+            <p class="card-text">₹799</p>
+            <button class="btn btn-cart w-100">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 6 -->
+      <div class="col-md-3">
+        <div class="card" data-name="Women's Denim Jacket" data-price="1499">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfPIhHR_M1JBPQWNipgaKANlrQewizdJnizA&s" class="card-img-top" alt="Denim Jacket" />
+          <div class="card-body">
+            <h5 class="card-title">Women's Denim Jacket</h5>
+            <p class="card-text">₹1,499</p>
+            <button class="btn btn-cart w-100">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 7 -->
+      <div class="col-md-3">
+        <div class="card" data-name="Silk Saree" data-price="2299">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMrsJc-lsLWBm4r2aAP9vyXU-Q9W7Tq-jWVw&s" class="card-img-top" alt="Saree" />
+          <div class="card-body">
+            <h5 class="card-title">Silk Saree</h5>
+            <p class="card-text">₹2,299</p>
+            <button class="btn btn-cart w-100">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 8 -->
+      <div class="col-md-3">
+        <div class="card" data-name="Printed Maxi Dress" data-price="1299">
+          <img src="https://5.imimg.com/data5/ECOM/Default/2023/2/BG/II/UK/34857587/whatsappimage2023-01-25at4-11-55pm-1-500x500.jpg" class="card-img-top" alt="Maxi Dress" />
+          <div class="card-body">
+            <h5 class="card-title">Printed Maxi Dress</h5>
+            <p class="card-text">₹1,299</p>
+            <button class="btn btn-cart w-100">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Modal -->
+  <div class="modal fade" id="cartModal" tabindex="-1" aria-labelledby="cartModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="cartModalLabel">Confirm Your Order</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <p><strong>Product:</strong> <span id="modalProductName"></span></p>
+          <p><strong>Price per Unit:</strong> ₹<span id="modalProductPrice"></span></p>
+          <label for="quantityInput"><strong>Quantity:</strong></label>
+          <input type="number" id="quantityInput" min="1" value="1" class="form-control" />
+          <p class="mt-2"><strong>Total Price:</strong> ₹<span id="modalTotalPrice"></span></p>
+          <hr />
+          <p><em>Do you want to confirm your order?</em></p>
+          <div id="orderConfirmedMessage" class="text-success fw-bold mt-3" style="display:none;">
+            Order confirmed! Thank you for your purchase.
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" id="confirmOrderBtn" class="btn btn-success">Confirm Order</button>
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    const cartModal = new bootstrap.Modal(document.getElementById('cartModal'));
+    const modalProductName = document.getElementById('modalProductName');
+    const modalProductPrice = document.getElementById('modalProductPrice');
+    const quantityInput = document.getElementById('quantityInput');
+    const modalTotalPrice = document.getElementById('modalTotalPrice');
+    const confirmOrderBtn = document.getElementById('confirmOrderBtn');
+    const orderConfirmedMessage = document.getElementById('orderConfirmedMessage');
+
+    let unitPrice = 0;
+
+    function updateTotalPrice() {
+      const qty = parseInt(quantityInput.value) || 1;
+      modalTotalPrice.textContent = (unitPrice * qty).toLocaleString();
+    }
+
+    document.querySelectorAll('.btn-cart').forEach(button => {
+      button.addEventListener('click', () => {
+        const card = button.closest('.card');
+        const productName = card.getAttribute('data-name');
+        unitPrice = Number(card.getAttribute('data-price'));
+
+        modalProductName.textContent = productName;
+        modalProductPrice.textContent = unitPrice.toLocaleString();
+        quantityInput.value = 1;
+        updateTotalPrice();
+
+        orderConfirmedMessage.style.display = 'none';
+        confirmOrderBtn.style.display = 'inline-block';
+
+        cartModal.show();
+      });
+    });
+
+    quantityInput.addEventListener('input', () => {
+      if (quantityInput.value < 1) quantityInput.value = 1;
+      updateTotalPrice();
+    });
+
+    confirmOrderBtn.addEventListener('click', () => {
+      confirmOrderBtn.style.display = 'none';
+      orderConfirmedMessage.style.display = 'block';
+
+      setTimeout(() => {
+        cartModal.hide();
+        confirmOrderBtn.style.display = 'inline-block';
+        orderConfirmedMessage.style.display = 'none';
+      }, 2000);
+    });
+  </script>
+</body>
+</html>
